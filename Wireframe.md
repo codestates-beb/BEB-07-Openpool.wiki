@@ -1,7 +1,7 @@
 제공화면 와이어
 
 
-![image](https://user-images.githubusercontent.com/112463036/209287176-bcb7e017-465c-4b6d-9ea0-1629e4bb2a5a.png)
+![image](https://user-images.githubusercontent.com/112463036/209287517-ff76e76d-2325-4201-9eff-2dc9a82164c3.png)
 
 
 ---
