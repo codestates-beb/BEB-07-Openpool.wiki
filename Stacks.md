@@ -10,3 +10,6 @@
 
 ## BlockChain
 - Metamask Provider / Web3 Library
+
+## Smart Contract
+- Solidity
