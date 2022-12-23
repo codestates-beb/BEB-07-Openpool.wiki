@@ -1,1 +1,1 @@
-https://github.com/codestates-beb/BEB-07-Openpool/wiki
+# [HOME](https://github.com/codestates-beb/BEB-07-Openpool/wiki)
