@@ -4,7 +4,7 @@
 - [팀원 별 역할](https://github.com/codestates-beb/BEB-07-Openpool/wiki/Worklog)
 - [팀룰](https://github.com/codestates-beb/BEB-07-Openpool/wiki/TeamRule)
 
-🧩 Plan
+🧩 PLAN
 - [요구사항](https://github.com/codestates-beb/BEB-07-Openpool/wiki/Requirements)
 - [기술스택](https://github.com/codestates-beb/BEB-07-Openpool/wiki/Stacks)
 - [DB 설계](https://github.com/codestates-beb/BEB-07-Openpool/wiki/DB-Schema)
