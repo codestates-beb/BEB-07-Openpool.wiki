@@ -21,4 +21,11 @@ ISSUE
 
 # 브랜칭 전략
 
+**[체계도]**
+
+![OpenPool_stack 002](https://user-images.githubusercontent.com/18072469/209435363-3ad31f25-ccf4-4ccf-a6a3-be65fbbed5c6.jpeg)
+
+BEB-07-Openpool 공식 Repo 매인(main, 이하 매인) 브랜치가 공식적으로 완성이 된 프로젝트 코드들입니다.
+각자 포크를 진행한 이후에 각자의 repo에서 개발을 진행하시기 바랍니다. 이후 각자의 repo에서 진행된 코드 작성 커밋은 dev 브랜치에 `merge request`를 보내면 됩니다.
+이후 dev 브랜치에서 여러 기본 테스트가 진행된 이후에 발견되는 문제가 없을 시 매인 브랜치에 최종적으로 merge를 하는 형식으로 진행할 계획입니다.
 
