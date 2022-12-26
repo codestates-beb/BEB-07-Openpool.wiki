@@ -6,6 +6,11 @@
 |NFT 민팅|스마트 컨트랙트 구현 없이, 제공하는 UI를 통해서 아트 디렉터가 NFT를 생성, 블록체인에 등록할 수 있다.||
 |NFT 거래|사용자 간 NFT 거래를 중개한다.||
 
+# 유스케이스
+![openpool_usecase](https://user-images.githubusercontent.com/18072469/209486186-e415ab2c-6fba-4763-b222-740a8b125e2d.jpg)
+
+# 작업지시서
+
 ## 메인페이지
 
 프론트엔드: NFT 데이터를 받아 화면에 리스트를 출력
