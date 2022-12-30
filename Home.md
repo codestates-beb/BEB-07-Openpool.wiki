@@ -15,5 +15,4 @@ NFT 마켓플레이스 Opensea 서비스가 제공하는 기능들을 따라 구
 - [DB 설계](https://github.com/codestates-beb/BEB-07-Openpool/wiki/DB-Schema)
 - [API 문서](https://github.com/codestates-beb/BEB-07-Openpool/wiki/API-document)
 - [와이어프레임](https://github.com/codestates-beb/BEB-07-Openpool/wiki/Wireframe)
-- [UI 디자인](https://github.com/codestates-beb/BEB-07-Openpool/wiki/UI-Design)
 - [프로토타입](https://github.com/codestates-beb/BEB-07-Openpool/wiki/Prototype)
