@@ -1,5 +1,5 @@
 # 기술스택
-![OpenPool_stack 001](https://user-images.githubusercontent.com/18072469/209336371-b3543709-9c86-4104-ba99-e5a632c14a64.jpeg)
+![OpenPool_stack 001](https://user-images.githubusercontent.com/18072469/210039573-603c2665-c6a2-4421-abe8-da340012d6dd.jpeg)
 
 ## FRONT-END
 - Framework: ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
