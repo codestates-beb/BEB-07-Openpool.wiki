@@ -9,6 +9,12 @@
 # 유스케이스
 ![openpool_usecase](https://user-images.githubusercontent.com/18072469/209486186-e415ab2c-6fba-4763-b222-740a8b125e2d.jpg)
 
+**[민팅 서비스 순서도]**
+![민팅](https://user-images.githubusercontent.com/18072469/210040089-224f6fb0-ed7a-4ac3-8b8b-dac4237d4eb3.jpg)
+
+**[컨트랙트 등록 순서도]**
+![컨트랙트등록](https://user-images.githubusercontent.com/18072469/210040108-a3f00ea5-7f84-42e3-b2e9-c13c4d24fdb6.jpg)
+
 # 작업지시서
 
 ## 메인페이지
